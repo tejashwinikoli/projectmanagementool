@@ -1,0 +1,10 @@
+
+def bubble_sort(arr):
+    n = len(arr)
+    for i in range(n):
+        # After each pass, the largest element settles at the end
+        for j in range(0, n-i-1):
+            if arr[j] > arr[j+1]:
+                # Swap if the element is greater than the next
+                arr[j], arr[j+1] = arr[j+1], arr[j]
+    return arr
